@@ -17,7 +17,7 @@ function fail(message: string): never {
 // Exactly one code point, and it must be a pictographic character.
 const codePoints = [...EMOJI];
 if (codePoints.length !== 1) {
-  fail(`entry must be exactly 1 character, got ${codePoints.length}`);
+  fail(`entry must be exactly 1 character (gate allows 1-8), got ${codePoints.length}`);
 }
 if (!/^\p{Extended_Pictographic}$/u.test(EMOJI)) {
   fail("entry is not an emoji character");
